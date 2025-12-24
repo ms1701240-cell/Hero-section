@@ -10,7 +10,7 @@
 
 #head{
     height: 100dvh;
-    background: linear-gradient(rgba(34, 32, 32, 0.767)),url('../assiment/img/agency-1.jpg');
+     background: linear-gradient(rgba(34, 32, 32, 0.767)),url('img/agency-1.jpg');
     background-position: center;
     background-size: cover;
 }
@@ -32,4 +32,5 @@
 
 .contentbutton{
     border-radius: 20%;
+
 }
